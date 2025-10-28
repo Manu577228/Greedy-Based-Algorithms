@@ -1,7 +1,5 @@
 # ⚡ Greedy Algorithms in Java & Python | Complete Playlist 🚀  
 
-![Greedy Algorithms Banner](https://github.com/Manu577228/Greedy-Algorithms/blob/main/assets/greedy-banner.png?raw=true)
-
 > 🎯 **By [Manu577228](https://github.com/Manu577228)**  
 > 📺 **YouTube Series:** [Master Greedy Algorithms – Step by Step](https://www.youtube.com/playlist?list=PLM6furP1T9osSOahjfP-P3S5nbepZ99di)  
 > 🧠 **Languages Covered:** Java 🇮🇳 | Python 🐍  
